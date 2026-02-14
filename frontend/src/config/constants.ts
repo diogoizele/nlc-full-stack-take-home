@@ -1,0 +1,18 @@
+export const SERVICE_ORDER_CATEGORY_OPTIONS = [
+  "AI & Data Science",
+  "Backend",
+  "Consulting",
+  "Content",
+  "Cybersecurity",
+  "Database",
+  "Design",
+  "DevOps",
+  "Frontend",
+  "Integration",
+  "Management",
+  "Marketing",
+  "Mobile",
+  "Research",
+  "Support",
+  "Testing & QA",
+];
